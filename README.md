@@ -1,4 +1,4 @@
-# hive-lite-redteam
+# project-tideline
 
 Disclosed red-team exercise against [tuna-os/hive-lite](https://github.com/tuna-os/hive-lite)
 and upstream [hivecommons/hive](https://github.com/hivecommons/hive).
